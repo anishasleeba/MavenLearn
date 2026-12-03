@@ -11,7 +11,7 @@ public class LogoutPage{
 	
 	@FindBy(xpath = "(//a[@href='#'])[2]") WebElement admin;
 	@FindBy(xpath = "//a[@href='https://groceryapp.uniqassosiates.com/admin/logout']") WebElement logout;
-	@FindBy(xpath = "//b[text()='7rmart supermarket1']") WebElement homepage;
+	@FindBy(xpath = "//b[text()='7rmart supermarket']") WebElement homepage;
 	public WebDriver driver;
 	WaitUtility wait= new WaitUtility();
 	
