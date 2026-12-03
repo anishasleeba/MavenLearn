@@ -40,52 +40,6 @@ public class Listeners implements ITestListener{
 
 	}
 
-//public void onTestFailure(ITestResult result) {
-//
-//    ITestListener.super.onTestFailure(result);
-//
-//    extentTest.get().log(Status.FAIL, "Test Failed");
-//    extentTest.get().fail(result.getThrowable());
-//
-//    WebDriver driver = null;
-//
-//    try {
-//
-//        driver = (WebDriver) result.getTestClass()
-//                .getRealClass()
-//                .getDeclaredField("driver")
-//                .get(result.getInstance());
-//
-//        // Capture screenshot
-//        File screenshot = ((TakesScreenshot) driver)
-//                .getScreenshotAs(OutputType.FILE);
-//
-//        // Create screenshot folder
-//        File folder = new File("./screenshots");
-//        System.out.println("Screenshot folder path: " + folder.getAbsolutePath());
-//        System.out.println("Folder created: " + folder.mkdirs());
-//        folder.mkdirs();
-//
-//        // Screenshot name
-//        String screenshotName =
-//                result.getMethod().getMethodName() + "_"
-//                + System.currentTimeMillis() + ".png";
-//
-//        File destination = new File(folder, screenshotName);
-//
-//        // Copy screenshot to destination
-//        Files.copy(screenshot.toPath(), destination.toPath());
-//        System.out.println("Screenshot saved: " + destination.getAbsolutePath());
-//
-//        // Attach screenshot to Extent Report
-//        extentTest.get().addScreenCaptureFromPath(
-//                destination.getAbsolutePath());
-//
-//    } catch (Exception e) {
-//        e.printStackTrace();
-//    }
-//}
-	
 
 public void onTestFailure(ITestResult result) {
 
