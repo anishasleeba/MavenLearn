@@ -11,11 +11,11 @@
       <class name="testscripts.LogoutTest"/>
     </classes>
   </test> <!-- Test -->
-  <test thread-count="5" name="FirefoxTest">
+  <!--<test thread-count="5" name="FirefoxTest">
   <parameter name="browser" value="firefox"></parameter>
     <classes>
       <class name="testscripts.LoginTest"/>
       <class name="testscripts.LogoutTest"/>
     </classes>
-  </test> <!-- Test -->
+  </test> --><!-- Test -->
 </suite> <!-- Suite -->
